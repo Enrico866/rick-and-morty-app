@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* I tuoi stili custom sotto l'import */
+body {
+  @apply bg-slate-900 text-slate-100 antialiased;
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
